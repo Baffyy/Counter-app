@@ -1,0 +1,40 @@
+.main-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 30vh;
+  width: 300px;
+  margin: 20% auto;
+  background-color: grey;
+  border-radius: 20px;
+}
+
+.btn {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.btn-p {
+  background-color: green;
+  cursor: pointer;
+  padding: 5px 10px;
+  border-radius: 50%;
+}
+
+.btn-n {
+  background-color: red;
+  cursor: pointer;
+  padding: 5px 10px;
+  border-radius: 50%;
+}
+
+.btn-p:hover {
+  background-color: darkgreen;
+}
+
+.btn-n:hover {
+  background-color: darkred;
+}
+
